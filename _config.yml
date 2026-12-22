@@ -1,48 +1,27 @@
 theme: jekyll-theme-chirpy
-# The Site Configuration
-
 lang: en
-
-timezone: America/New_York
-
-title: "Wealth & Rich News"
-tagline: "Financial News & Insights"
-description: "Automated financial news from Wealth & Rich"
-url: "https://wealthandrich.github.io/news"
-
+timezone: Asia/Dubai
+title: "The Wealth Wire"
+tagline: "What changed. What it means. What to watch."
+description: "Sourced analysis from Wealth & Rich on citizenship, residency, offshore structuring, gold and global mobility."
+url: "https://wealthandrich.github.io"
+baseurl: "/news"
 github:
   username: wealthandrich
-
 twitter:
-  username: wealthandrich
-
+  username: WealthandRichX
 social:
   name: Wealth & Rich
   email: info@wealthandrich.com
   links:
     - https://wealthandrich.com
-    - https://t.me/cbinewschannel
-    - https://twitter.com/wealthandrich
-    - https://linkedin.com/company/wealthandrich
-
+    - https://www.instagram.com/wealthandrichcom
+    - https://www.threads.com/@wealthandrichcom
+    - https://www.linkedin.com/company/108834102
+    - https://x.com/WealthandRichX
 theme_mode: dark
-
-avatar: "/commons/avatar.jpg"
-
 toc: true
-
-actions:
-  edit_post:
-    enabled: false
-    url: ""
-    static_url: false
-
-comments:
-  provider: 
-
 paginate: 10
-baseurl: ""
-
 kramdown:
   footnote_backlink: "&#8617;&#xfe0e;"
   syntax_highlighter: rouge
@@ -53,12 +32,10 @@ kramdown:
     block:
       line_numbers: true
       start_line: 1
-
 collections:
   tabs:
     output: true
     sort_by: order
-
 defaults:
   - scope:
       path: ""
@@ -78,10 +55,8 @@ defaults:
     values:
       layout: page
       permalink: /:title/
-
 sass:
   style: compressed
-
 compress_html:
   clippings: all
   comments: all
@@ -90,7 +65,6 @@ compress_html:
   blanklines: false
   ignore:
     envs: [development]
-
 exclude:
   - "*.gem"
   - "*.gemspec"
@@ -101,7 +75,6 @@ exclude:
   - purgecss.js
   - "*.config.js"
   - "package*.json"
-
 jekyll-archives:
   enabled: [categories, tags]
   layouts:

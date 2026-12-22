@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#bf953f"/><stop offset=".25" stop-color="#fcf6ba"/><stop offset=".5" stop-color="#b38728"/><stop offset=".75" stop-color="#fbf5b7"/><stop offset="1" stop-color="#aa771c"/></linearGradient>
+<radialGradient id="r" cx=".8" cy=".1" r=".9"><stop offset="0" stop-color="#d4af37" stop-opacity=".35"/><stop offset="1" stop-color="#050505" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="627" fill="#050505"/><rect width="1200" height="627" fill="url(#r)"/>
+<rect x="24" y="24" width="1152" height="579" fill="none" stroke="#d4af37" stroke-width="2"/>
+<text x="70" y="110" font-family="Georgia,serif" font-style="italic" font-size="44" fill="url(#g)">Wealth &amp; Rich</text>
+<text x="72" y="148" font-family="Arial,sans-serif" font-size="20" letter-spacing="4" fill="#e5ac57">THE WEALTH WIRE</text>
+<text x="70" y="300" font-family="Georgia,serif" font-size="64" fill="#f5f0e8">Australia sold half its gold.</text>
+<text x="70" y="378" font-family="Georgia,serif" font-size="64" fill="url(#g)">Does it know something?</text>
+<text x="72" y="452" font-family="Arial,sans-serif" font-size="26" fill="#cdc3b4">36 tonnes sold, first sale since 1997, as man-made gold</text>
+<text x="72" y="490" font-family="Arial,sans-serif" font-size="26" fill="#cdc3b4">moves from myth to physics. Coincidence, or signal?</text>
+<text x="70" y="565" font-family="Arial,sans-serif" font-size="22" fill="#e5ac57">wealthandrich.com</text>
+</svg>
