@@ -1,0 +1,57 @@
+---
+---
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* The Wealth Wire: Wealth & Rich black and gold */
+:root {
+  --main-bg: #050505;
+  --mask-bg: #0a0a0a;
+  --main-border-color: #8a6d2f;
+  --text-color: #f5f0e8;
+  --text-muted-color: #cdc3b4;
+  --heading-color: #f5f0e8;
+  --label-color: #e5ac57;
+  --link-color: #e5ac57;
+  --link-underline-color: #d4af37;
+  --sidebar-bg: #050505;
+  --sidebar-border-color: #8a6d2f;
+  --sidebar-muted-color: #cdc3b4;
+  --sidebar-active-color: #d4af37;
+  --sidebar-hover-bg: #141008;
+  --sidebar-btn-bg: #141008;
+  --sidebar-btn-color: #e5ac57;
+  --topbar-bg: rgba(5, 5, 5, 0.92);
+  --topbar-text-color: #f5f0e8;
+  --search-border-color: #8a6d2f;
+  --card-bg: #0d0b07;
+  --card-header-bg: #141008;
+  --card-hover-bg: #171208;
+  --card-shadow: rgba(212, 175, 55, 0.14);
+  --tag-border: #8a6d2f;
+  --tag-shadow: rgba(212, 175, 55, 0.12);
+  --btn-border-color: #8a6d2f;
+  --blockquote-border-color: #d4af37;
+  --blockquote-text-color: #cdc3b4;
+}
+
+/* MotionSites-inspired layer: cinematic, calm UI, scroll reveals */
+html { scroll-behavior: smooth; }
+body { background: radial-gradient(1200px 600px at 80% -10%, rgba(212,175,55,.14), transparent 60%), #050505; }
+#sidebar .site-title { font-family: Georgia, 'Playfair Display', serif; font-style: italic; color: #d4af37; letter-spacing: .01em; }
+#sidebar .site-subtitle { letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; }
+.post-preview, .card-wrapper.card { border-radius: 18px; overflow: hidden; transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; border: 1px solid rgba(138,109,47,.45); }
+.post-preview:hover, .card-wrapper.card:hover { transform: translateY(-6px); border-color: #d4af37; box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(212,175,55,.15); }
+h1, h2, h3 { letter-spacing: -.01em; }
+.post-content h2 { color: #d4af37; margin-top: 2.2em; }
+a { transition: color .3s ease; }
+.btn, .tag { border-radius: 999px; }
+#topbar-wrapper { backdrop-filter: blur(14px); }
+@media (prefers-reduced-motion: no-preference) {
+  .post-preview, .card-wrapper.card { animation: ww-rise .8s ease-out both; }
+  @keyframes ww-rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+}
