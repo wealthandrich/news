@@ -1,4 +1,71 @@
----
-layout: home
-# Index page
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wealth Wire | Wealth &amp; Rich</title>
+<meta name="description" content="The Wealth Wire: sourced analysis on citizenship, residency, offshore structuring, gold and global mobility. What changed, what it means, what to watch.">
+<link rel="stylesheet" href="assets/css/wealth-wire.css">
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<nav>
+  <a class="logo" href="./">Wealth &amp; Rich</a>
+  <div class="links">
+    <a href="#latest">Latest</a><a href="#archive">Archive</a>
+    <a href="https://wealthandrich.com">Programs</a>
+    <a href="https://www.instagram.com/wealthandrichcom">Instagram</a>
+    <a href="https://www.linkedin.com/company/108834102">LinkedIn</a>
+    <a href="https://x.com/WealthandRichX">X</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <p class="eyebrow reveal">THE WEALTH WIRE | ANALYSIS | 22 DEC 2026</p>
+  <h1 class="reveal">Australia sold half its gold. <span>Does it know something?</span></h1>
+  <p class="sub reveal">36 tonnes sold, first sale since 1997, as man-made gold moves from myth to physics. Coincidence, or signal?</p>
+  <div class="cta reveal">
+    <a class="pill gold" href="articles/australia-sold-half-its-gold-man-made-gold.html">Read the analysis</a>
+    <a class="pill" href="#archive">Browse 999 stories</a>
+  </div>
+  <div class="stats reveal">
+    <div><strong data-count="36">0</strong><small>tonnes sold</small></div>
+    <div><strong data-count="4140" data-prefix="US$">0</strong><small>average price / oz</small></div>
+    <div><strong data-count="675">0</strong><small>tonnes bought by central banks, 9M 2026</small></div>
+    <div><strong data-count="29">0</strong><small>picograms of CERN gold</small></div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div id="ticker"></div></div>
+
+<main>
+  <section id="latest">
+    <p class="eyebrow">LATEST ANALYSIS</p>
+    <div class="grid">
+      <article class="card reveal"><p class="meta">ANALYSIS | GOLD</p><h2>Australia sold half its gold</h2><p>What changed, what it means, and what man-made gold does and does not change for reserve holders.</p><a href="articles/australia-sold-half-its-gold-man-made-gold.html">Read more</a></article>
+      <article class="card reveal"><p class="meta">POLICY | HUNGARY</p><h2>Closure proposed, not yet law</h2><p>Bill T/1123 would abolish the Guest Investor visa and residence permit from 1 January 2027.</p></article>
+      <article class="card reveal"><p class="meta">CONFIRMED | CAYMAN</p><h2>Annual fees rise by CI$100</h2><p>Every exempted company fee band rises from 1 January 2027. BVI stays at US$550 a year.</p></article>
+    </div>
+  </section>
+
+  <section id="archive">
+    <p class="eyebrow">THE ARCHIVE</p>
+    <h2 class="section-title">Every story, searchable.</h2>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search citizenship, gold, UAE, offshore..." aria-label="Search stories">
+      <div class="chips" id="chips"></div>
+    </div>
+    <p id="count" class="count"></p>
+    <div class="grid" id="results"></div>
+    <button id="more" class="pill gold" type="button">Load more</button>
+  </section>
+</main>
+
+<footer>
+  <p class="logo">Wealth &amp; Rich</p>
+  <p>What changed · What it means · What to watch</p>
+  <p><a href="https://wealthandrich.com">wealthandrich.com</a> · <a href="https://www.threads.com/@wealthandrichcom">Threads</a> · <a href="mailto:info@wealthandrich.com">info@wealthandrich.com</a></p>
+</footer>
+<script src="assets/js/wealth-wire.js"></script>
+</body>
+</html>
